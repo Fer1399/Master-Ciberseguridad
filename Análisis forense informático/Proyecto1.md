@@ -231,14 +231,6 @@ En CMD como administrador:
 wsl --unmount "\\?\C:\Users\USUARIO_WINDOWS\Downloads\destino.vhdx"
 ```
 
-## Errores que me encontré
-
-| Error | Causa | Solución |
-|---|---|---|
-| `Could not resolve hostname ip_de_kali` | Dejé el texto de ejemplo en lugar de la IP | Poner la IP real de la Kali |
-| `special device /dev/sdX1 does not exist` | `sdX` era un ejemplo | Mirar el nombre real con `lsblk` |
-| `"create" no se reconoce como un comando` | Lo escribí en CMD, fuera de `diskpart` | Entrar en `diskpart` y esperar a ver `DISKPART>` |
-
 ## Evidencia
 
 ![Disco montado en WSL y visto desde el Explorador de Windows](images/01-disco-montado-wsl.png)
