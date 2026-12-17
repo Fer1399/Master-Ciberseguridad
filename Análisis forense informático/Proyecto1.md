@@ -244,3 +244,7 @@ wsl --unmount "\\?\C:\Users\USUARIO_WINDOWS\Downloads\destino.vhdx"
 ## Resultado
 
 La imagen pasó de la Kali a Windows por SSH, se volcó en un disco virtual y se montó en WSL. El archivo `Hola` se ve tanto desde Linux como desde Windows.
+
+## Relacionado
+
+En [Pregunta de examen.md](Pregunta%20de%20examen.md) está el caso de un disco virtual `.vhd` que ya tiene contenido y se conecta a WSL sin volcar ninguna imagen.
